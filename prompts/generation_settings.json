@@ -1,0 +1,37 @@
+{
+  "runtime": "Ollama /api/generate, not streamed; parameters not listed here keep Ollama's defaults",
+  "system_A": {
+    "model": "llama3.2 (3B, Q4_K_M)",
+    "options": {
+      "temperature": 0.0,
+      "num_predict": 150
+    },
+    "inputs": "question cut at 400 characters, answer at 1,500",
+    "score_extraction": "first number after \"score\": in the output; otherwise the first standalone number; three attempts, then no score"
+  },
+  "system_B": {
+    "model": "qwen2.5 (7B, Q4_K_M)",
+    "options": {
+      "temperature": 0.0,
+      "num_predict": 200,
+      "num_gpu": 99,
+      "num_ctx": 4096
+    },
+    "inputs": "answer cut at 1,500 characters; an empty answer scores 0 without a model call",
+    "score_extraction": "first number after \"score\": in the output; otherwise the first standalone number; three attempts, then no score"
+  },
+  "identical_prompt": {
+    "models": [
+      "llama3.2",
+      "qwen2.5"
+    ],
+    "options": {
+      "temperature": 0,
+      "num_predict": 400,
+      "num_gpu": 99,
+      "num_ctx": 2048
+    },
+    "reference_block": "'Reference material for grading:' then '- [model_answer] ' and the model answer, cut at 800 characters; empty in the ungrounded condition; the retrieval condition adds three passages of up to 600 characters",
+    "score_extraction": "JSON; then the first {...} block; then the \"score\" field; then the first standalone number; three attempts, then no score"
+  }
+}

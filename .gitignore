@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Private data never enters this repository
+private/
+Human_Tech.xlsx
+Human.xlsx
+**/paired_scores_*.csv
+
+# Regenerated on demand
+results/synthetic_run/
+.pytest_cache/

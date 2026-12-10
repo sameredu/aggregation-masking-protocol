@@ -1,0 +1,25 @@
+{
+  "title": "Aggregation-Masking Protocol (amprotocol): reference implementation and reproduction package",
+  "upload_type": "software",
+  "version": "1.2.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Yaghi, Samer A.",
+      "affiliation": "University College of Applied Sciences; The Islamic University of Gaza",
+      "orcid": "0009-0001-0268-7163"
+    },
+    {
+      "name": "AbuSamra, Aiman Ahmed",
+      "affiliation": "The Islamic University of Gaza"
+    }
+  ],
+  "description": "Reference implementation of a task-decomposed statistical protocol for paired LLM comparisons: cluster bootstrap by subject, per-task paired tests with rank-based effect sizes, and an aggregation-masking check. Includes the reproduction scripts of the accompanying paper, aggregate results and a synthetic data generator. No student data are included.",
+  "keywords": [
+    "LLM evaluation",
+    "statistical significance testing",
+    "cluster bootstrap",
+    "effect size",
+    "automated assessment"
+  ]
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release and the paper below."
+title: "Aggregation-Masking Protocol (amprotocol): reference implementation"
+version: 1.2.0
+license: MIT
+authors:
+  - family-names: Yaghi
+    given-names: Samer A.
+    orcid: "https://orcid.org/0009-0001-0268-7163"
+    affiliation: "The Islamic University of Gaza"
+  - family-names: AbuSamra
+    given-names: Aiman Ahmed
+    affiliation: "The Islamic University of Gaza"
+repository-code: "https://github.com/sameredu/aggregation-masking-protocol"
+preferred-citation:
+  type: unpublished
+  title: "Aggregation Masking in LLM Evaluation: A Task-Decomposed Statistical Evaluation Protocol"
+  authors:
+    - family-names: Yaghi
+      given-names: Samer A.
+    - family-names: AbuSamra
+      given-names: Aiman Ahmed
+  year: 2026
+  notes: "Manuscript submitted for publication."

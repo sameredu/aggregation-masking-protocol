@@ -1,0 +1,27 @@
+{
+  "source_file": "Human_Tech.xlsx",
+  "sha256": "e549238cffa79fcf4a4e626f13bde4c4153365f12b2ac4d2e4ec74149bea24c7",
+  "N_total": 574,
+  "students": 82,
+  "questions": [
+    "CS5_Q1",
+    "CS5_Q2",
+    "CS5_Q3",
+    "CS5_Q4",
+    "CS5_Q5",
+    "CS5_Q6",
+    "CS5_Q7"
+  ],
+  "excluded_open_rows_missing_llama": 4,
+  "excluded_by_question": {
+    "CS5_Q5": 3,
+    "CS5_Q6": 1
+  },
+  "N_paired_primary": 570,
+  "N_open_paired": 242,
+  "qwk_primary_convention": "quadratic kappa, integer scores 0-100",
+  "qwk_sensitivity_convention": "quadratic kappa, grade bands [60, 70, 80, 90]",
+  "ground_truth": "Mark_Human_Tech (instructor of record, single expert rater)",
+  "seed": 42,
+  "n_boot": 10000
+}

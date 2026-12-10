@@ -1,0 +1,21 @@
+{
+  "student_wilcoxon_p": [0.110, 0.0006],
+  "student_r_rb": [0.213, 0.0006],
+  "open_mean_diff": [2.64, 0.006],
+  "open_ci_lo": [-0.10, 0.1],
+  "open_ci_hi": [5.49, 0.1],
+  "student_sign_flip_p": [0.053, 0.003],
+  "terminology_p": [8.7e-08, 6e-10],
+  "comparison_p": [0.082, 0.0006],
+  "enumeration_p": [1.6e-09, 6e-11],
+  "terminology_exact_p": [2.0e-08, 6e-10],
+  "enumeration_exact_p": [2.5e-11, 6e-13],
+  "terminology_holm_p": [1.7e-07, 6e-09],
+  "enumeration_holm_p": [4.9e-09, 1.1e-10],
+  "terminology_imputed_p_max": [1.1e-05, 6e-07],
+  "comparison_imputed_p_min": [0.057, 0.0006],
+  "T12_A_terminology_pct": [82, 0.6],
+  "T12_B_terminology_pct": [99, 0.6],
+  "T12_A_comparison_pct": [94, 0.6],
+  "T12_B_comparison_pct": [96, 0.6]
+}
